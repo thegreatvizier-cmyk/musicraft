@@ -5,7 +5,7 @@ import { FormEvent, useState } from 'react';
 // "Switching from another distributor?" — paste a Spotify / Deezer link and see the
 // catalog we would move, with its UPC and ISRC codes, on the portal's public page.
 
-const PREVIEW_URL = 'https://royalties.musicraft.eu/switch';
+const PREVIEW_URL = { en: 'https://royalties.musicraft.eu/switch', cs: 'https://royalties.musicraft.eu/prechod' };
 
 const TEXT = {
   en: {
@@ -45,7 +45,7 @@ export default function SwitchSection({ lang = 'en' }: { lang?: 'en' | 'cs' }) {
   const submit = (e: FormEvent) => {
     e.preventDefault();
     const value = link.trim();
-    window.location.href = value ? `${PREVIEW_URL}?link=${encodeURIComponent(value)}` : PREVIEW_URL;
+    window.location.href = value ? `${PREVIEW_URL[lang]}?link=${encodeURIComponent(value)}` : PREVIEW_URL[lang];
   };
 
   return (
