@@ -27,6 +27,9 @@ const nextConfig = {
       },
       ...pages.map((p) => ({ source: `/${p}`, destination: `/musicraft/${p}`, permanent: false })),
       { source: '/partners', destination: 'https://partners.musicraft.eu', permanent: false },
+      // Catalog transfer: the preview lives on the portal; the Czech entry is the section on /cs.
+      { source: '/switch', destination: 'https://royalties.musicraft.eu/switch', permanent: false },
+      { source: '/cs/prechod', destination: '/cs#prechod', permanent: false },
       { source: '/musicraft/partners', destination: 'https://partners.musicraft.eu', permanent: false },
 
       // Legacy URLs from the previous site — still indexed by search engines.
