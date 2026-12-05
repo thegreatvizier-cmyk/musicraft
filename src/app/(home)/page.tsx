@@ -6,6 +6,7 @@ import Link from 'next/link';
 import MusicraftNav from '../musicraft/components/MusicraftNav';
 import MusicraftFooter from '../musicraft/components/MusicraftFooter';
 import CookieConsentBanner from '../musicraft/components/CookieConsentBanner';
+import SwitchSection from '../musicraft/components/SwitchSection';
 
 const DSP_LOGOS = [
   { name: 'Spotify', color: '#1DB954', icon: '♫' },
@@ -397,6 +398,9 @@ export default function MusicraftHome() {
             </div>
           </div>
         </section>
+
+        {/* SWITCH FROM ANOTHER DISTRIBUTOR */}
+        <SwitchSection lang="en" />
 
         {/* HOW IT WORKS */}
         <section id="how-it-works" className="py-24 px-6" style={{ borderTop: '1px solid rgba(255,255,255,0.06)' }}>
