@@ -955,6 +955,7 @@ export const POSTS: Post[] = [
     description:
       'Přechod k jinému hudebnímu distributorovi neznamená začínat od nuly. Co si připravit, v jakém pořadí postupovat a na co si dát pozor, aby vám zůstala přehrání i místa v playlistech.',
     date: '2026-11-21',
+    updated: '2026-12-05',
     readingMinutes: 5,
     cover: 'switch',
     body: [
@@ -984,13 +985,19 @@ export const POSTS: Post[] = [
         type: 'table',
         head: ['Údaj', 'Kde ho najdete'],
         rows: [
-          ['Kód ISRC ke každé skladbě', 'V detailu vydání nebo v exportu katalogu u současného distributora'],
+          ['Kód ISRC ke každé skladbě', 'V detailu vydání nebo v exportu katalogu u současného distributora, případně v našem náhledu katalogu'],
           ['Kód UPC ke každému vydání', 'Tamtéž, u singlu, EP i alba'],
           ['Původní datum vydání', 'V detailu vydání nebo přímo na platformě'],
           ['Názvy skladeb a interpretů', 'Přesně jak jsou na platformách, včetně verzí (Radio Edit, feat.)'],
           ['Zvukový soubor', 'Původní master, ideálně WAV, se stejnou délkou'],
           ['Obal a typ vydání', 'Stejný obrázek, singl zůstává singlem a album albem'],
         ],
+      },
+      {
+        type: 'callout',
+        variant: 'musicraft',
+        title: 'Kódy celého katalogu za minutu',
+        text: 'Vložte odkaz na svůj profil na Spotify nebo Deezeru do [náhledu katalogu](/cs/prechod) a uvidíte všechna svá vydání s kódy UPC a ISRC. Nic nemusíte hledat ani opisovat a hned víte, jestli některé skladbě kód chybí.',
       },
       { type: 'h2', text: 'Postup krok za krokem' },
       {
@@ -1016,6 +1023,7 @@ export const POSTS: Post[] = [
           '**Překlepy v kódech.** Stačí jeden prohozený ISRC a skladba se propojí špatně nebo vůbec. Kontrolujte kód po kódu.',
           '**Remastery a nové verze.** Pokud nahrávku upravíte, jde o novou verzi s novým ISRC a čísla se nepřenesou. Pro přechod použijte původní master.',
           '**Spotify for Artists.** Přístup k profilu interpreta vám zůstane. Profil patří vám, ne distributorovi.',
+          '**Ochrana profilu na Spotify.** Pokud máte ve Spotify for Artists zapnutou ochranu profilu (Artist Profile Protection), nové vydání od nového distributora tam musíte schválit. Jinak se na vašem profilu neobjeví.',
         ],
       },
       {
@@ -1032,11 +1040,11 @@ export const POSTS: Post[] = [
       },
       {
         type: 'cta',
-        title: 'Přechod k Musicraftu za vás vyřídíme',
+        title: 'Podívejte se, jak by váš přechod vypadal',
         text:
-          'Pošlete nám přehled katalogu. Převezmeme kódy a metadata, zkontrolujeme je proti tomu, co je na platformách, doručíme vydání a dáme vám vědět, kdy můžete u původního distributora požádat o stažení.',
-        button: 'Chci distribuci',
-        href: '/musicraft/apply',
+          'Vložte odkaz na svůj profil a uvidíte katalog, který převedeme, i s kódy. Kontrolu, doručení i načasování stažení u původního distributora vyřídíme za vás. Při převodu aspoň 3 vydání na roční tarif: Pro o 30 % levněji každý rok, dokud na něm zůstanete, Lite o 15 % levněji první rok.',
+        button: 'Zobrazit můj katalog',
+        href: '/cs/prechod',
       },
     ],
   },
