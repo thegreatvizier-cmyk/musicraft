@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { POSTS } from '@/content/blog';
+import { POSTS, postPath, counterpartOf } from '@/content/blog';
 
 const BASE = 'https://www.musicraft.eu';
 
@@ -29,15 +29,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
-  const csPosts = POSTS.filter((p) => p.lang === 'cs');
-  if (csPosts.length) {
-    pages.push({ url: `${BASE}/cs/blog`, lastModified: now, changeFrequency: 'weekly', priority: 0.6 });
-    for (const post of csPosts) {
+  for (const lang of ['cs', 'en'] as const) {
+    const posts = POSTS.filter((p) => p.lang === lang);
+    if (!posts.length) continue;
+    const index = lang === 'cs' ? '/cs/blog' : '/blog';
+    pages.push({ url: `${BASE}${index}`, lastModified: now, changeFrequency: 'weekly', priority: 0.6 });
+    for (const post of posts) {
+      const other = counterpartOf(post);
       pages.push({
-        url: `${BASE}/cs/blog/${post.slug}`,
+        url: `${BASE}${postPath(post)}`,
         lastModified: new Date(post.updated ?? post.date),
         changeFrequency: 'monthly',
         priority: 0.6,
+        ...(other ? { alternates: { languages: { [post.lang]: `${BASE}${postPath(post)}`, [other.lang]: `${BASE}${postPath(other)}` } } } : {}),
       });
     }
   }

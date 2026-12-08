@@ -6,7 +6,7 @@ import Image from 'next/image';
 
 const NAV = {
   en: {
-    links: [['Pricing', '/musicraft/pricing'], ['How It Works', '/musicraft/how-it-works'], ['Artists & Labels', '/musicraft/artists'], ['Support', '/musicraft/support']],
+    links: [['Pricing', '/musicraft/pricing'], ['How It Works', '/musicraft/how-it-works'], ['Artists & Labels', '/musicraft/artists'], ['Blog', '/blog'], ['Support', '/musicraft/support']],
     cta: 'Apply for Distribution',
     home: '/',
     switchLabel: 'CZ',
@@ -23,7 +23,7 @@ const NAV = {
   },
 } as const;
 
-export default function MusicraftNav({ lang = 'en' }: { lang?: 'en' | 'cs' }) {
+export default function MusicraftNav({ lang = 'en', switchHref }: { lang?: 'en' | 'cs'; switchHref?: string }) {
   const t = NAV[lang];
   const [scrollY, setScrollY] = useState(0);
 
@@ -51,7 +51,7 @@ export default function MusicraftNav({ lang = 'en' }: { lang?: 'en' | 'cs' }) {
         ))}
       </div>
       <div className="flex items-center gap-3">
-        <Link href={t.switchHref} hrefLang={lang === 'en' ? 'cs' : 'en'} title={t.switchTitle} className="text-sm font-semibold px-3 py-2 rounded-lg" style={{ color: 'rgba(232,232,240,0.8)', border: '1px solid rgba(255,255,255,0.15)', fontFamily: 'Manrope, sans-serif' }}>{t.switchLabel}</Link>
+        <Link href={switchHref ?? t.switchHref} hrefLang={lang === 'en' ? 'cs' : 'en'} title={t.switchTitle} className="text-sm font-semibold px-3 py-2 rounded-lg" style={{ color: 'rgba(232,232,240,0.8)', border: '1px solid rgba(255,255,255,0.15)', fontFamily: 'Manrope, sans-serif' }}>{t.switchLabel}</Link>
         <Link href="/musicraft/apply" className="text-sm font-semibold px-5 py-2 rounded-lg text-white" style={{ background: 'linear-gradient(135deg, #7C3AED, #06B6D4)', fontFamily: 'Manrope, sans-serif' }}>{t.cta}</Link>
       </div>
     </nav>

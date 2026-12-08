@@ -4,7 +4,7 @@ import MusicraftNav from '../../musicraft/components/MusicraftNav';
 import MusicraftFooter from '../../musicraft/components/MusicraftFooter';
 import SetLangCs from '../SetLangCs';
 
-export function BlogShell({ children }: { children: React.ReactNode }) {
+export function BlogShell({ children, lang = 'cs', switchHref }: { children: React.ReactNode; lang?: 'cs' | 'en'; switchHref?: string }) {
   return (
     <div
       style={{
@@ -15,10 +15,10 @@ export function BlogShell({ children }: { children: React.ReactNode }) {
         minHeight: '100vh',
       }}
     >
-      <SetLangCs />
-      <MusicraftNav lang="cs" />
+      {lang === 'cs' && <SetLangCs />}
+      <MusicraftNav lang={lang} switchHref={switchHref} />
       <main className="px-6 pt-32 pb-24">{children}</main>
-      <MusicraftFooter lang="cs" />
+      <MusicraftFooter lang={lang} />
     </div>
   );
 }
@@ -54,4 +54,12 @@ export function Inline({ text }: { text: string }) {
 export function formatDateCs(iso: string) {
   const [y, mo, d] = iso.split('-').map(Number);
   return `${d}. ${mo}. ${y}`;
+}
+
+const MONTHS_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
+export function formatDate(iso: string, lang: 'cs' | 'en') {
+  if (lang === 'cs') return formatDateCs(iso);
+  const [y, mo, d] = iso.split('-').map(Number);
+  return `${MONTHS_EN[mo - 1]} ${d}, ${y}`;
 }

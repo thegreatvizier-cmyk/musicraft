@@ -5,7 +5,7 @@ const FOOTER = {
   en: {
     tagline: 'Controlled music distribution for artists and labels who care about quality.',
     heads: ['Product', 'Company', 'Legal', 'Contact'],
-    product: [['Pricing', '/musicraft/pricing'], ['Add-ons', '/musicraft/addons'], ['How It Works', '/musicraft/how-it-works'], ['Artists & Labels', '/musicraft/artists']],
+    product: [['Pricing', '/musicraft/pricing'], ['Add-ons', '/musicraft/addons'], ['How It Works', '/musicraft/how-it-works'], ['Artists & Labels', '/musicraft/artists'], ['Blog', '/blog']],
     company: [['Support', '/musicraft/support'], ['Contact', '/musicraft/contact'], ['Partner Program', 'https://partners.musicraft.eu']],
     legal: [['Terms of Service', '/musicraft/terms'], ['Privacy Policy', '/musicraft/privacy'], ['Partner Terms', 'https://partners.musicraft.eu/terms']],
     rights: 'All rights reserved.',

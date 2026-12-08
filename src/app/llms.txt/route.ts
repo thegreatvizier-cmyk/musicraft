@@ -1,14 +1,17 @@
-import { POSTS } from '@/content/blog';
+import { POSTS, postPath } from '@/content/blog';
 
 // llms.txt: a short, plain-text guide to the site for AI assistants.
 export const dynamic = 'force-static';
 
 export function GET() {
   const base = 'https://www.musicraft.eu';
-  const posts = POSTS.filter((p) => p.lang === 'cs')
-    .sort((a, b) => b.date.localeCompare(a.date))
-    .map((p) => `- [${p.title}](${base}/cs/blog/${p.slug}): ${p.description}`)
-    .join('\n');
+  const list = (lang: 'cs' | 'en') =>
+    POSTS.filter((p) => p.lang === lang)
+      .sort((a, b) => b.date.localeCompare(a.date))
+      .map((p) => `- [${p.title}](${base}${postPath(p)}): ${p.description}`)
+      .join('\n');
+  const posts = list('cs');
+  const postsEn = list('en');
 
   const body = `# Musicraft
 
@@ -35,6 +38,9 @@ Musicraft (musicraft.eu, musicraft.cz) is a music distribution service operated 
 - [Support](${base}/musicraft/support)
 - [Apply for distribution](${base}/musicraft/apply)
 - [Partner Program](https://partners.musicraft.eu): recurring commission for managers, producers and studios
+
+## Blog (English)
+${postsEn}
 
 ## Blog (Czech)
 ${posts}

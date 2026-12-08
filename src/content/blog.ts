@@ -29,13 +29,106 @@ export type Post = {
   cover: CoverIcon;
   // optional fixed cover look; by default covers rotate by publication order
   coverVariant?: CoverVariant;
+  // slug of the same article in the other language, if it exists
+  pair?: string;
   body: Block[];
 };
 
 export const POSTS: Post[] = [
   {
+    slug: 'distrokid-alternative',
+    lang: 'en',
+    pair: 'alternativa-k-distrokidu',
+    title: 'A DistroKid alternative: when a distributor with human support pays off',
+    description:
+      'DistroKid and similar self-service distributors are cheap until something goes wrong. When they stop being enough, what they really cost, and what you get with curated distribution like Musicraft.',
+    date: '2026-12-08',
+    readingMinutes: 6,
+    cover: 'compare',
+    coverVariant: { palette: 3, motif: 3 },
+    body: [
+      {
+        type: 'p',
+        text:
+          'DistroKid, TuneCore, Amuse and Ditto are self-service distributors. You sign up, upload your music and a few days later it is on Spotify. For many artists that is a good choice. But everything from filling in the metadata to fixing problems stays with you, and when something breaks, you deal with it through a form and a person you will never meet. This article is for those who have already hit that wall, or would rather not.',
+      },
+      {
+        type: 'flow',
+        nodes: [
+          { label: 'Self-service distributor', sub: 'you upload it, you fix it' },
+          { label: 'Curated distribution', sub: 'review and support from a person' },
+        ],
+        caption: 'Both get you onto Spotify. The difference is who carries the work and the risk.',
+      },
+      { type: 'h2', text: 'When a self-service distributor stops being enough' },
+      {
+        type: 'ul',
+        items: [
+          '**A platform rejects your release** and you do not know why. Support replies with a template and your release date is getting closer.',
+          '**Your track ends up on another artist’s profile** with the same name. Fixing it through tickets takes weeks while fans find your music under someone else.',
+          '**You are switching distributors** and worry about losing streams, statistics and playlist placements.',
+          '**You run a label or manage several artists** and need clear statements to pay each of them.',
+          '**You want to release a music video** on Spotify or Apple Music, but your distributor does not offer it, or only for an extra fee.',
+        ],
+      },
+      { type: 'h2', text: 'What it really costs' },
+      {
+        type: 'p',
+        text: 'A yearly self-service subscription looks cheap. The real price also includes things you do not see at first:',
+      },
+      {
+        type: 'table',
+        head: ['Hidden cost', 'How it shows up'],
+        rows: [
+          ['Paid add-ons', 'YouTube Content ID, music videos, keeping your music live after you cancel. Some services charge for these separately, sometimes per track.'],
+          ['A rejected release', 'A moved release date, a missed playlist pitch and promotion planned for a day when nothing came out.'],
+          ['Cancelling your plan', 'With DistroKid, your releases are taken down unless you paid for an add-on in advance. With Amuse they stay live, but the service starts taking 25% of your earnings.'],
+          ['Your time', 'Hours spent filling in metadata, fixing errors and waiting for support to reply.'],
+        ],
+      },
+      {
+        type: 'callout',
+        variant: 'warning',
+        title: 'Beware of stream promises',
+        text: 'Whoever you choose, stay away from services that guarantee streams or playlist placements. Platforms detect artificial streams and can remove your music.',
+      },
+      { type: 'h2', text: 'What you get with Musicraft' },
+      {
+        type: 'steps',
+        items: [
+          { title: 'Every release reviewed by a person', text: 'Before a release goes out, we check the artwork, metadata and rights. Most reasons for rejection never come up.' },
+          { title: 'Problems solved directly with the platforms', text: 'A track on the wrong profile, wrong metadata, a stuck profile claim. We do not send you to a form, we sort it out for you.' },
+          { title: 'A real person to talk to', text: 'You know who you are writing to and you get a reply within a guaranteed time: on the Pro plan, within one business day.' },
+          { title: 'Music videos for every artist', text: 'We deliver official music videos to Spotify, Apple Music, VEVO and TIDAL on every plan.' },
+          { title: 'Switching without losses', text: 'We move your catalog from another distributor with the same ISRC and UPC codes, so you keep your streams, statistics and playlist placements.' },
+          { title: 'Statements built for labels', text: 'Closed monthly statements by platform and track, downloadable as PDF. Paying your artists takes minutes.' },
+        ],
+      },
+      { type: 'h2', text: 'Who Musicraft is not for' },
+      {
+        type: 'p',
+        text:
+          'If you release dozens of tracks a year, handle everything yourself and the lowest price matters most, a self-service distributor will probably be enough. Musicraft makes sense when music is your work or your business, and every stuck release costs you money and nerves.',
+      },
+      {
+        type: 'callout',
+        variant: 'musicraft',
+        title: 'How applying works',
+        text: 'Musicraft is not an instant sign-up. We review every catalog before we start working together, so we know we can help you. Plans start at €19 per month plus a revenue share, see [pricing](/musicraft/pricing) for details.',
+      },
+      {
+        type: 'cta',
+        title: 'Looking for a DistroKid alternative?',
+        text: 'Send us an application with a link to your music. We will get back to you and talk through what switching would look like.',
+        button: 'Apply for distribution',
+        href: '/musicraft/apply',
+      },
+    ],
+  },
+  {
     slug: 'alternativa-k-distrokidu',
     lang: 'cs',
+    pair: 'distrokid-alternative',
     title: 'Alternativa k DistroKidu: kdy se vyplatí distributor s lidskou podporou',
     description:
       'DistroKid a podobné samoobslužné služby jsou levné, dokud se nic nepokazí. Kdy přestanou stačit, kolik vás stojí doopravdy a co dostanete u kurátorované distribuce jako Musicraft.',
@@ -1064,4 +1157,15 @@ export function coverVariantOf(post: Post): CoverVariant {
     .map((x) => x.p);
   const n = ordered.indexOf(post);
   return { palette: n % 5, motif: n % 4 };
+}
+
+// URL path of a post on the site.
+export function postPath(post: Pick<Post, 'lang' | 'slug'>) {
+  return post.lang === 'cs' ? `/cs/blog/${post.slug}` : `/blog/${post.slug}`;
+}
+
+// The same article in the other language, if there is one.
+export function counterpartOf(post: Post) {
+  if (!post.pair) return undefined;
+  return getPost(post.lang === 'cs' ? 'en' : 'cs', post.pair);
 }
