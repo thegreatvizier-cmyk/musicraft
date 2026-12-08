@@ -36,6 +36,173 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: 'podvody-se-streamy-a-zmena-distributora',
+    lang: 'cs',
+    pair: 'streaming-fraud-and-switching-distributors',
+    title: 'Podvody se streamy: co se mění a proč na tom záleží, když měníte distributora',
+    description:
+      'První trest vězení za podvod se streamy, šetření v USA a doporučení Music Fights Fraud Alliance. Co z toho plyne pro umělce a labely a jak se připravit na přechod k jinému distributorovi.',
+    date: '2026-12-08',
+    readingMinutes: 6,
+    cover: 'shield',
+    coverVariant: { palette: 1, motif: 0 },
+    body: [
+      {
+        type: 'p',
+        text:
+          'Podvody se streamy už nejsou jen věc pravidel platforem. Letos na podzim se z nich stala trestní a politická otázka a distributoři se domlouvají na společných pravidlech. Pro poctivé umělce je to dobrá zpráva. Zároveň to ale znamená, že při přechodu k jinému distributorovi se budou víc prověřovat historie katalogu a doklady o právech. Shrnujeme, co se stalo, a hlavně co z toho plyne v praxi.',
+      },
+      { type: 'h2', text: 'Co se stalo' },
+      {
+        type: 'ul',
+        items: [
+          '**První trest vězení.** Americký soud v New Yorku 6. října 2026 poslal Michaela Smithe na 18 měsíců do vězení. Pomocí tisíců falešných účtů pouštěl dokola skladby vytvořené umělou inteligencí a inkasoval tak přes 8 milionů dolarů na licenčních poplatcích, které musí vrátit. ([MBW](https://www.musicbusinessworldwide.com/man-behind-8m-ai-song-and-bot-streaming-fraud-is-sentenced-to-18-months-in-prison/))',
+          '**Šetření v USA.** O den později americký úřad pro autorská práva vyhlásil na žádost Kongresu veřejné šetření o podvodech se streamy: jak jsou rozšířené, co stojí, jak souvisejí s hudbou z AI a jaká řešení by pomohla. ([copyright.gov](https://www.copyright.gov/policy/music-streaming-fraud/))',
+          '**Společná pravidla.** Music Fights Fraud Alliance, sdružení platforem, labelů a distributorů založené v roce 2023, zveřejnila devět [doporučení proti podvodům](https://recs.musicfightsfraud.com/). Podle jejího předsedy Stephena Whitea je chce od roku 2027 uplatňovat u svých členů jako provozní standard. ([MBW](https://www.musicbusinessworldwide.com/music-streaming-fraud-is-a-serious-problem-in-the-industry-with-serious-consequences/))',
+        ],
+      },
+      { type: 'h2', text: 'Co doporučení znamenají pro umělce a labely' },
+      {
+        type: 'p',
+        text:
+          'Doporučení jsou psaná pro firmy, ale dopadnou na každého, kdo vydává hudbu. Z pohledu distributora vidíme čtyři hlavní změny:',
+      },
+      {
+        type: 'table',
+        head: ['Doporučení', 'Co to znamená pro vás'],
+        rows: [
+          ['Ověřování klientů', 'Distributor si ověří, kdo jste a že katalog, který k němu převádíte, opravdu vlastníte nebo zastupujete. Připravte si smlouvy a doklady o právech.'],
+          ['Kontrola obsahu a údajů', 'Prověřuje se původ skladeb, autorství a u hudby z AI i to, jestli má potřebná práva.'],
+          ['Zadržení a vrácení výplat', 'Výplaty za podezřelé streamy se mohou pozdržet a peníze za prokázaně umělé streamy se mohou vymáhat zpět, i zpětně.'],
+          ['Sdílení informací', 'Distributoři a platformy si mají v mezích ochrany osobních údajů předávat informace o podvodech. Historie katalogu tak může jít s vámi.'],
+        ],
+      },
+      {
+        type: 'callout',
+        variant: 'tip',
+        title: 'Právo se ohradit',
+        text: 'Doporučení počítají i s tím, že klient musí dostat férovou možnost rozhodnutí rozporovat. Umělé streamy vám může pustit i někdo jiný bez vašeho vědomí. Proto se vyplatí mít přehled o svých statistikách a dokumentaci k vydáním.',
+      },
+      { type: 'h2', text: 'Přechod k jinému distributorovi v nové situaci' },
+      {
+        type: 'p',
+        text:
+          'Dosud byl přechod hlavně technická věc: zachovat kódy ISRC a UPC a navázat vydání. Postup popisujeme v článku [Jak přejít k jinému distributorovi](/cs/blog/jak-prejit-k-jinemu-distributorovi). Nově bude stejně důležité, jak vypadá historie katalogu. Než začnete s převodem, projděte si:',
+      },
+      {
+        type: 'steps',
+        items: [
+          { title: 'Doklady o právech', text: 'Smlouvy s interprety a producenty, dohody o podílech a licence k samplům. Nový distributor se na ně může zeptat dřív, než katalog přijme.' },
+          { title: 'Statistiky za poslední rok', text: 'Ve Spotify for Artists zkontrolujte náhlé skoky přehrání, neobvyklé země nebo playlisty, které neznáte. Pokud něco nesedí, řešte to s distributorem ještě před převodem.' },
+          { title: 'Zadržené výplaty a upozornění', text: 'Zeptejte se současného distributora, jestli u některé skladby neeviduje podezřelé streamy, zadržené peníze nebo poplatek od platformy. Takové vydání je lepší vyřešit, než ho převádět.' },
+          { title: 'Seznam vydání s kódy', text: 'Mějte přehled všech vydání s kódy UPC a ISRC. Rychle ho získáte v našem [náhledu katalogu](/cs/prechod).' },
+        ],
+      },
+      {
+        type: 'callout',
+        variant: 'warning',
+        title: 'Placené playlisty se nevyplatí',
+        text: 'Služby, které slibují streamy nebo místa v playlistech za peníze, jsou nejčastější cesta, jak se k umělým streamům dostat i bez zlého úmyslu. Víc v článku [Umělé streamy a placené playlisty](/cs/blog/umele-streamy-a-placene-playlisty).',
+      },
+      {
+        type: 'callout',
+        variant: 'musicraft',
+        title: 'Jak to děláme u Musicraftu',
+        text: 'Každý katalog si projdeme ještě před přijetím: kdo za ním stojí, komu patří práva a jak vypadají jeho čísla. Nové doporučení tedy pro nás neznamená změnu postupu, ale potvrzení toho, jak pracujeme od začátku. Pro klienty to znamená klidnější přechod a menší riziko nepříjemných překvapení po něm.',
+      },
+      {
+        type: 'cta',
+        title: 'Zvažujete převod katalogu?',
+        text: 'Vložte odkaz na svůj profil do náhledu katalogu a uvidíte všechna vydání s kódy. Pak se ozvěte a probereme, jak by převod vypadal.',
+        button: 'Otevřít náhled katalogu',
+        href: '/cs/prechod',
+      },
+    ],
+  },
+  {
+    slug: 'streaming-fraud-and-switching-distributors',
+    lang: 'en',
+    pair: 'podvody-se-streamy-a-zmena-distributora',
+    title: 'Streaming fraud crackdown: what changes when you switch distributors',
+    description:
+      'The first prison sentence for streaming fraud, a US inquiry and new Music Fights Fraud Alliance recommendations. What it means for artists and labels, and how to prepare your catalog before moving to a new distributor.',
+    date: '2026-12-08',
+    readingMinutes: 6,
+    cover: 'shield',
+    coverVariant: { palette: 1, motif: 0 },
+    body: [
+      {
+        type: 'p',
+        text:
+          'Streaming fraud is no longer just a matter of platform rules. This autumn it became a criminal and political issue, and distributors are agreeing on shared standards. That is good news for honest artists. It also means that when you move to a new distributor, your catalog history and proof of rights will get a closer look. Here is what happened and, more importantly, what it means in practice.',
+      },
+      { type: 'h2', text: 'What happened' },
+      {
+        type: 'ul',
+        items: [
+          '**The first prison sentence.** On October 6, 2026, a federal court in New York sentenced Michael Smith to 18 months in prison. Using thousands of fake accounts to stream AI-generated tracks around the clock, he collected more than $8 million in royalties, which he has to forfeit. ([MBW](https://www.musicbusinessworldwide.com/man-behind-8m-ai-song-and-bot-streaming-fraud-is-sentenced-to-18-months-in-prison/))',
+          '**A US inquiry.** The next day, at the request of Congress, the US Copyright Office opened a public inquiry into streaming fraud: how widespread it is, what it costs, how it relates to AI-generated music and which solutions could work. ([copyright.gov](https://www.copyright.gov/policy/music-streaming-fraud/))',
+          '**Shared standards.** The Music Fights Fraud Alliance, a group of platforms, labels and distributors founded in 2023, published nine [fraud mitigation recommendations](https://recs.musicfightsfraud.com/). According to its chair Stephen White, the alliance plans to apply them as an operating standard for its members from 2027. ([MBW](https://www.musicbusinessworldwide.com/music-streaming-fraud-is-a-serious-problem-in-the-industry-with-serious-consequences/))',
+        ],
+      },
+      { type: 'h2', text: 'What the recommendations mean for artists and labels' },
+      {
+        type: 'p',
+        text: 'The recommendations are written for companies, but they affect everyone who releases music. From a distributor’s point of view, four changes matter most:',
+      },
+      {
+        type: 'table',
+        head: ['Recommendation', 'What it means for you'],
+        rows: [
+          ['Know your customer', 'Your distributor will verify who you are and that you actually own or represent the catalog you are bringing. Have your contracts and proof of rights ready.'],
+          ['Content and metadata checks', 'The origin of tracks, authorship and, for AI-generated music, the necessary rights are checked.'],
+          ['Payout holds and clawbacks', 'Payouts for suspicious streams can be held, and money from proven artificial streams can be recovered, even after the fact.'],
+          ['Information sharing', 'Distributors and platforms are expected to share information about fraud, within privacy rules. Your catalog history can follow you.'],
+        ],
+      },
+      {
+        type: 'callout',
+        variant: 'tip',
+        title: 'The right to contest',
+        text: 'The recommendations also say clients should get a fair chance to contest decisions. Someone else can send artificial streams to your music without your knowledge, so it pays to keep an eye on your statistics and keep records of your releases.',
+      },
+      { type: 'h2', text: 'Switching distributors in the new situation' },
+      {
+        type: 'p',
+        text:
+          'Until now, switching was mostly technical: keep the ISRC and UPC codes and make sure releases carry over without a gap. From now on, your catalog history matters just as much. Before you start a transfer, go through:',
+      },
+      {
+        type: 'steps',
+        items: [
+          { title: 'Proof of rights', text: 'Contracts with artists and producers, split agreements and sample licences. A new distributor may ask for them before accepting your catalog.' },
+          { title: 'Your statistics for the past year', text: 'In Spotify for Artists, look for sudden spikes, unusual countries or playlists you do not recognise. If something looks off, sort it out with your current distributor before the transfer.' },
+          { title: 'Held payouts and warnings', text: 'Ask your current distributor whether any track has flagged streams, withheld royalties or a platform fee. It is better to resolve such a release than to move it.' },
+          { title: 'A list of releases with codes', text: 'Have an overview of all releases with their UPC and ISRC codes. Our [catalog preview](/switch) builds it for you in seconds.' },
+        ],
+      },
+      {
+        type: 'callout',
+        variant: 'warning',
+        title: 'Paid playlists are not worth it',
+        text: 'Services that promise streams or playlist placements for money are the most common way artists end up with artificial streams, even without meaning to.',
+      },
+      {
+        type: 'callout',
+        variant: 'musicraft',
+        title: 'How we handle it at Musicraft',
+        text: 'We review every catalog before we accept it: who is behind it, who owns the rights and what its numbers look like. So the new recommendations do not change how we work, they confirm how we have worked from the start. For our clients, that means a calmer transfer and fewer unpleasant surprises afterwards.',
+      },
+      {
+        type: 'cta',
+        title: 'Thinking about moving your catalog?',
+        text: 'Paste a link to your artist profile into the catalog preview and see all your releases with their codes. Then get in touch and we will talk through the transfer.',
+        button: 'Open the catalog preview',
+        href: '/switch',
+      },
+    ],
+  },
+  {
     slug: 'distrokid-alternative',
     lang: 'en',
     pair: 'alternativa-k-distrokidu',

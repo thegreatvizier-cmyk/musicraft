@@ -10,7 +10,8 @@ export type CoverIcon =
   | 'label'
   | 'globe'
   | 'upload'
-  | 'compare';
+  | 'compare'
+  | 'shield';
 
 const ICONS: Record<CoverIcon, string> = {
   switch: '<path d="M4 8h14"/><path d="M14 4l4 4-4 4"/><path d="M20 16H6"/><path d="M10 12l-4 4 4 4"/>',
@@ -24,6 +25,7 @@ const ICONS: Record<CoverIcon, string> = {
   globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3z"/>',
   upload: '<path d="M12 15V4"/><path d="M7.5 8.5L12 4l4.5 4.5"/><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/>',
   compare: '<rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/><path d="M5.5 9h2"/><path d="M5.5 13h2"/><path d="M16.5 9h2"/><path d="M16.5 13h2"/>',
+  shield: '<path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/>',
 };
 
 // Colour pairs and background motifs that covers rotate through, all within the Musicraft palette.
