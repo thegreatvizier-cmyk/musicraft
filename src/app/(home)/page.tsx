@@ -265,7 +265,7 @@ export default function MusicraftHome() {
 
           <div className="relative z-10 mt-20 w-full max-w-3xl mx-auto">
             <p className="text-center text-xs font-medium mb-6" style={{ color: 'rgba(232,232,240,0.35)', letterSpacing: '0.12em', textTransform: 'uppercase' }}>Distributed to major music and video platforms</p>
-            <div className="grid grid-cols-3 sm:grid-cols-5 md:grid-cols-9 gap-3">
+            <div className="grid grid-cols-4 md:grid-cols-8 gap-3">
               {DSP_LOGOS.map((dsp) => (
                 <div key={dsp.name} className="flex flex-col items-center gap-2 p-3 rounded-xl" style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.06)' }}>
                   <div className="w-9 h-9 rounded-xl flex items-center justify-center text-lg" style={{ background: `${dsp.color}20`, color: dsp.color }}>{dsp.icon}</div>
