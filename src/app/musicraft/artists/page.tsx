@@ -93,7 +93,6 @@ const PLATFORMS = [
   { name: 'Spotify', color: '#1DB954' },
   { name: 'Apple Music', color: '#FC3C44' },
   { name: 'YouTube Music', color: '#FF0000' },
-  { name: 'VEVO', color: '#E8E8F0' },
   { name: 'Amazon Music', color: '#00A8E1' },
   { name: 'TIDAL', color: '#00FFFF' },
   { name: 'Deezer', color: '#FF0092' },

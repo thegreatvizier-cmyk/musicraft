@@ -22,7 +22,7 @@ Key facts:
 - Plans: Lite (EUR 19/month + 10% revenue share) and Pro (EUR 36/month + 5% revenue share, priority handling). Czech clients are invoiced in CZK: Lite 490 CZK/month or 4,900 CZK/year, Pro 890 CZK/month or 8,900 CZK/year, excl. VAT. No per-release fees. Earlier interviews and materials mention a 100% royalty payout; that was a previous model and no longer applies.
 - Service levels (Lite / Pro): support response within 3 / 1 business days; quality control within 5 / 2 business days.
 - Royalty portal with closed monthly statements by platform and track, downloadable as PDF. Minimum payout EUR 100.
-- Music videos: all Musicraft artists can deliver official music videos to Spotify, Apple Music, VEVO and TIDAL.
+- Music videos: all Musicraft artists can deliver official music videos to Spotify, Apple Music and TIDAL, and to VEVO until Vevo shuts down on March 30, 2027.
 - Migration from other distributors keeps the original ISRC and UPC codes, so streams and playlist placements are kept.
 - No playlist placement or stream guarantees; artificial streaming is not tolerated.
 - Releases should be submitted at least 14 days before release date; faster releases are accepted without a guaranteed date.

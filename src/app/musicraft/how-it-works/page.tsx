@@ -57,7 +57,7 @@ const STEPS = [
     detail: null,
     bulletPrefix: null,
     bullets: null,
-    dsps: ['Spotify', 'Apple Music', 'YouTube Music', 'Amazon Music', 'TikTok', 'TIDAL', 'VEVO', 'Deezer'],
+    dsps: ['Spotify', 'Apple Music', 'YouTube Music', 'Amazon Music', 'TikTok', 'TIDAL', 'Deezer'],
   },
   {
     num: '07',

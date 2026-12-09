@@ -56,7 +56,7 @@ const FAQS = [
   {
     question: 'Can I distribute music videos as well?',
     answer:
-      'Yes. Musicraft distributes official music videos to Spotify, Apple Music, VEVO and TIDAL. On Spotify, the video is linked directly to the track you release with us.',
+      'Yes. Musicraft distributes official music videos to Spotify, Apple Music and TIDAL, and to VEVO until it shuts down on March 30, 2027. On Spotify, the video is linked directly to the track you release with us.',
   },
   {
     question: 'How long does the application review take?',

@@ -266,7 +266,7 @@ export const POSTS: Post[] = [
           { title: 'Every release reviewed by a person', text: 'Before a release goes out, we check the artwork, metadata and rights. Most reasons for rejection never come up.' },
           { title: 'Problems solved directly with the platforms', text: 'A track on the wrong profile, wrong metadata, a stuck profile claim. We do not send you to a form, we sort it out for you.' },
           { title: 'A real person to talk to', text: 'You know who you are writing to and you get a reply within a guaranteed time: on the Pro plan, within one business day.' },
-          { title: 'Music videos for every artist', text: 'We deliver official music videos to Spotify, Apple Music, VEVO and TIDAL on every plan.' },
+          { title: 'Music videos for every artist', text: 'We deliver official music videos to Spotify, Apple Music and TIDAL on every plan.' },
           { title: 'Switching without losses', text: 'We move your catalog from another distributor with the same ISRC and UPC codes, so you keep your streams, statistics and playlist placements.' },
           { title: 'Statements built for labels', text: 'Closed monthly statements by platform and track, downloadable as PDF. Paying your artists takes minutes.' },
         ],
@@ -357,7 +357,7 @@ export const POSTS: Post[] = [
           { title: 'Kontrolu každého vydání člověkem', text: 'Než vydání odejde na platformy, projdeme obal, údaje i práva. Většina důvodů k zamítnutí se tak vůbec neobjeví. Víc o nejčastějších důvodech v článku [Proč platforma zamítla vydání](/cs/blog/proc-platforma-zamitla-vydani).' },
           { title: 'Řešení problémů přímo s platformami', text: 'Skladba na cizím profilu, chybné údaje, zaseknutý nárok na profil. Neposíláme vás do formuláře, řešíme to za vás.' },
           { title: 'Konkrétního člověka v češtině', text: 'Víte, komu píšete, a odpověď dostanete v garantované lhůtě: u tarifu Pro do jednoho pracovního dne.' },
-          { title: 'Videoklipy pro všechny umělce', text: 'Oficiální videoklipy doručujeme na Spotify, Apple Music, VEVO a TIDAL bez ohledu na tarif. Víc v článku [Videoklip na Spotify a Apple Music](/cs/blog/videoklip-na-spotify-a-apple-music).' },
+          { title: 'Videoklipy pro všechny umělce', text: 'Oficiální videoklipy doručujeme na Spotify, Apple Music a TIDAL bez ohledu na tarif. Víc v článku [Videoklip na Spotify a Apple Music](/cs/blog/videoklip-na-spotify-a-apple-music).' },
           { title: 'Přechod bez ztrát', text: 'Katalog od jiného distributora převedeme se stejnými kódy ISRC a UPC, takže zůstanou streamy, statistiky i místa v playlistech. Postup najdete v článku [Jak přejít k jinému distributorovi](/cs/blog/jak-prejit-k-jinemu-distributorovi).' },
           { title: 'Výkazy pro labely', text: 'Uzavřené měsíční výkazy podle platforem a skladeb, ke stažení v PDF. Vyúčtování interpretům je pak otázka minut.' },
         ],
@@ -487,7 +487,7 @@ export const POSTS: Post[] = [
         type: 'callout',
         variant: 'musicraft',
         title: 'Jak to funguje u Musicraftu',
-        text: 'Každé vydání před odesláním zkontrolujeme, aby prošlo napoprvé. Doručujeme na Spotify, Apple Music, TIDAL, YouTube Music, TikTok, Instagram a desítky dalších platforem, videoklipy i na Spotify, Apple Music a VEVO. A když se něco pokazí, řešíte to s konkrétním člověkem v češtině.',
+        text: 'Každé vydání před odesláním zkontrolujeme, aby prošlo napoprvé. Doručujeme na Spotify, Apple Music, TIDAL, YouTube Music, TikTok, Instagram a desítky dalších platforem, videoklipy i na Spotify, Apple Music a TIDAL. A když se něco pokazí, řešíte to s konkrétním člověkem v češtině.',
       },
       {
         type: 'cta',
@@ -912,8 +912,9 @@ export const POSTS: Post[] = [
     lang: 'cs',
     title: 'Jak dostat videoklip na Spotify a Apple Music',
     description:
-      'Videoklipy už nejsou jen na YouTube. Jak se klip dostane na Spotify, Apple Music, VEVO a TIDAL, co platformy vyžadují a co připravit, aby vyšel spolu se skladbou.',
+      'Videoklipy už nejsou jen na YouTube. Jak se klip dostane na Spotify, Apple Music a TIDAL, co platformy vyžadují, co znamená konec Veva a co připravit, aby klip vyšel spolu se skladbou.',
     date: '2026-11-21',
+    updated: '2026-12-09',
     readingMinutes: 6,
     cover: 'video',
     coverVariant: { palette: 3, motif: 4 },
@@ -921,7 +922,13 @@ export const POSTS: Post[] = [
       {
         type: 'p',
         text:
-          'Na YouTube nahrajete videoklip sami za pár minut. Na **Spotify**, **Apple Music**, **VEVO** nebo **TIDAL** ale jen přes distributora. Vyplatí se to: posluchač pak klip uvidí přímo tam, kde vaši hudbu poslouchá, a nemusí kvůli němu nikam odcházet.',
+          'Na YouTube nahrajete videoklip sami za pár minut. Na **Spotify**, **Apple Music** nebo **TIDAL** ale jen přes distributora. Vyplatí se to: posluchač pak klip uvidí přímo tam, kde vaši hudbu poslouchá, a nemusí kvůli němu nikam odcházet.',
+      },
+      {
+        type: 'callout',
+        variant: 'warning',
+        title: 'Aktualizace 9. 12. 2026: Vevo končí',
+        text: 'Vevo ukončí provoz do 30. března 2027. Co to znamená pro vaše klipy, najdete v části Vevo končí níže.',
       },
       { type: 'h2', text: 'Videoklipy na Spotify' },
       {
@@ -942,7 +949,7 @@ export const POSTS: Post[] = [
         type: 'callout',
         variant: 'musicraft',
         title: 'U Musicraftu mají distribuci videa všichni umělci',
-        text: 'Nemusíte čekat, až se vám nabídne beta v Spotify for Artists. Každý umělec u nás může videoklip doručit na Spotify a zároveň na Apple Music, VEVO a TIDAL. Klip napojíme rovnou ke skladbě, kterou u nás máte.',
+        text: 'Nemusíte čekat, až se vám nabídne beta v Spotify for Artists. Každý umělec u nás může videoklip doručit na Spotify a zároveň na Apple Music a TIDAL. Klip napojíme rovnou ke skladbě, kterou u nás máte.',
       },
       {
         type: 'callout',
@@ -950,13 +957,13 @@ export const POSTS: Post[] = [
         title: 'Canvas není videoklip',
         text: 'Canvas je krátká smyčka o délce několika sekund, která běží za skladbou v přehrávači. Nahráváte ho sami v Spotify for Artists. Videoklip je celé video ke skladbě a jde přes distributora. Jedno nevylučuje druhé.',
       },
-      { type: 'h2', text: 'Jedno video, čtyři platformy' },
+      { type: 'h2', text: 'Jedno video, tři platformy' },
       {
         type: 'flow',
         nodes: [
           { label: 'Váš videoklip', sub: 'video, náhled a údaje' },
           { label: 'Distributor', sub: 'kontrola a doručení' },
-          { label: 'Spotify, Apple Music, VEVO, TIDAL', sub: 'najednou' },
+          { label: 'Spotify, Apple Music, TIDAL', sub: 'najednou' },
         ],
         link: 'video ISRC',
         caption: 'Stejný HD master pokryje všechny platformy. Každá ho pak zobrazí po svém.',
@@ -967,7 +974,6 @@ export const POSTS: Post[] = [
         rows: [
           ['Spotify', 'V přehrávači, na profilu a u vydání', 'Stejný distributor jako u skladby, jen oficiální klipy'],
           ['Apple Music', 'U interpreta a u skladby', 'Doručuje se jako samostatné video vydání'],
-          ['VEVO', 'Kanál interpreta na YouTube a TV aplikace', 'Potřebujete kanál VEVO'],
           ['TIDAL', 'U interpreta a u skladby', 'Stejné video jako pro ostatní'],
         ],
       },
@@ -975,13 +981,13 @@ export const POSTS: Post[] = [
       {
         type: 'p',
         text:
-          'Nejpodrobnější požadavky má VEVO. Když video splní je, projde i na ostatních platformách.',
+          'Když video splní tyto parametry, projde na všech platformách.',
       },
       {
         type: 'table',
         head: ['Parametr', 'Požadavek (HD)'],
         rows: [
-          ['Rozlišení', '1920 × 1080, na šířku (16 : 9). VEVO přijímá i 4K.'],
+          ['Rozlišení', '1920 × 1080, na šířku (16 : 9), případně 4K.'],
           ['Formát', 'MOV nebo MP4, kodek H.264 nebo ProRes. Pro 4K jen ProRes.'],
           ['Snímková frekvence', 'Původní, nejméně 23,98 snímku za sekundu, bez prokládání.'],
           ['Datový tok', 'Ideálně 20 Mb/s, nejméně 7,5 Mb/s.'],
@@ -989,17 +995,11 @@ export const POSTS: Post[] = [
           ['Úvodní a závěrečné titulky', 'Nevkládejte. Žádné tabule s názvem, logy ani závěrečné karty.'],
         ],
       },
-      { type: 'h2', text: 'Kanál VEVO' },
+      { type: 'h2', text: 'Vevo končí' },
       {
         type: 'p',
         text:
-          'Na YouTube vycházejí klipy z VEVO na kanálu interpreta s koncovkou VEVO, například JmenoInterpretaVEVO. Název má nejvýš 20 znaků včetně slova VEVO, bez mezer, diakritiky a speciálních znaků. Založení nového kanálu trvá obvykle kolem pěti pracovních dnů.',
-      },
-      {
-        type: 'callout',
-        variant: 'warning',
-        title: 'Kanál VEVO vyřešte před prvním doručením',
-        text: 'Po doručení už kanál u klipu nejde změnit. Klip doručený bez kanálu skončí jen v televizních aplikacích VEVO a na YouTube ho pak dostanete jen tak, že se stáhne a doručí znovu.',
+          'Vevo v prosinci 2026 oznámilo, že provoz ukončí do 30. března 2027. Klipy, které na Vevu už vyšly, zůstanou na oficiálních kanálech interpretů na YouTube. Do ukončení na Vevo ještě doručujeme. U nových klipů ale doporučujeme počítat hlavně se Spotify, Apple Music a TIDAL a klip na YouTube mít na oficiálním kanálu interpreta.',
       },
       { type: 'h2', text: 'Co připravit kromě videa' },
       {
@@ -1014,9 +1014,9 @@ export const POSTS: Post[] = [
       },
       {
         type: 'cta',
-        title: 'Videoklipy distribuujeme na Spotify, Apple Music, VEVO i TIDAL',
+        title: 'Videoklipy distribuujeme na Spotify, Apple Music i TIDAL',
         text:
-          'Klip doručíme na všechny platformy najednou. Na Spotify ho napojíme rovnou ke skladbě, protože audio máte u nás. Zkontrolujeme technické parametry videa a vyřídíme i založení kanálu VEVO.',
+          'Klip doručíme na všechny platformy najednou. Na Spotify ho napojíme rovnou ke skladbě, protože audio máte u nás, a zkontrolujeme technické parametry videa.',
         button: 'Chci distribuci',
         href: '/musicraft/apply',
       },

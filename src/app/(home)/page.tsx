@@ -15,7 +15,6 @@ const DSP_LOGOS = [
   { name: 'TikTok', color: '#FF0050', icon: '▶' },
   { name: 'Amazon Music', color: '#00A8E1', icon: '◉' },
   { name: 'Deezer', color: '#A238FF', icon: '◈' },
-  { name: 'VEVO', color: '#FF0000', icon: '▶' },
   { name: 'TIDAL', color: '#00FFFF', icon: '◎' },
   { name: 'Audiomack', color: '#FFA500', icon: '♬' },
 ];
@@ -63,7 +62,7 @@ const NOT_FOR_ITEMS = [
 ];
 
 const WHAT_WE_DO_CARDS = [
-  { icon: '📡', title: 'DSP Distribution', desc: 'Delivery of audio releases and music videos to major platforms including Spotify, Apple Music, YouTube Music, VEVO, TIDAL and others.' },
+  { icon: '📡', title: 'DSP Distribution', desc: 'Delivery of audio releases and music videos to major platforms including Spotify, Apple Music, YouTube Music, TIDAL and others.' },
   { icon: '🔎', title: 'Metadata Quality Control', desc: 'Manual verification before DSP delivery.' },
   { icon: '🖼️', title: 'Artwork Review', desc: 'Ensuring artwork meets platform requirements.' },
   { icon: '🎧', title: 'Audio Quality Check', desc: 'Validation of audio format and technical standards.' },
@@ -75,7 +74,7 @@ const FAQ_ITEMS = [
   { q: 'Do you pay out 100% of royalties?', a: 'We used to work on a 100% payout model, as mentioned in some earlier interviews. Today our plans combine a monthly fee with a revenue share: Lite €19 per month plus 10%, Pro €36 per month plus 5%. There are no per-release fees.' },
   { q: 'Is there a per-release fee?', a: 'No. Musicraft charges a monthly plan fee plus a revenue share on royalties generated through distributed releases. There are no per-release fees.' },
   { q: 'How long does distribution take?', a: 'QC turnaround is up to 5 business days on Lite and up to 2 business days on Pro. DSP processing times are controlled by each platform.' },
-  { q: 'Does Musicraft distribute music videos?', a: 'Yes. Musicraft distributes official music videos to Spotify, Apple Music, VEVO and TIDAL. On Spotify, the video is linked directly to the track you release with us.' },
+  { q: 'Does Musicraft distribute music videos?', a: 'Yes. Musicraft distributes official music videos to Spotify, Apple Music and TIDAL, and to VEVO until it shuts down on March 30, 2027. On Spotify, the video is linked directly to the track you release with us.' },
 ];
 
 export default function MusicraftHome() {

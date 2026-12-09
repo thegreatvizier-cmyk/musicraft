@@ -15,7 +15,6 @@ const DSP_LOGOS = [
   { name: 'TikTok', color: '#FF0050', icon: '▶' },
   { name: 'Amazon Music', color: '#00A8E1', icon: '◉' },
   { name: 'Deezer', color: '#A238FF', icon: '◈' },
-  { name: 'VEVO', color: '#FF0000', icon: '▶' },
   { name: 'TIDAL', color: '#00FFFF', icon: '◎' },
   { name: 'Audiomack', color: '#FFA500', icon: '♬' },
 ];
@@ -63,7 +62,7 @@ const NOT_FOR_ITEMS = [
 ];
 
 const WHAT_WE_DO_CARDS = [
-  { icon: '📡', title: 'Distribuce na platformy', desc: 'Doručení audio vydání i videoklipů na Spotify, Apple Music, YouTube Music, VEVO, TIDAL a další.' },
+  { icon: '📡', title: 'Distribuce na platformy', desc: 'Doručení audio vydání i videoklipů na Spotify, Apple Music, YouTube Music, TIDAL a další.' },
   { icon: '🔎', title: 'Kontrola metadat', desc: 'Každé vydání ručně zkontrolujeme ještě před odesláním na platformy.' },
   { icon: '🖼️', title: 'Kontrola obalu', desc: 'Ověříme, že artwork splňuje požadavky platforem.' },
   { icon: '🎧', title: 'Kontrola zvuku', desc: 'Ověříme formát a technické parametry nahrávky.' },
@@ -104,7 +103,7 @@ const FAQ_ITEMS = [
   { q: 'Jak a kdy dostanu peníze?', a: 'Výnosy uvidíte v royalty portálu v uzavřených měsíčních výkazech. Vyplácíme od zůstatku 100 EUR. Nižší částka zůstává na vašem účtu a přechází do dalších období.' },
   { q: 'Jak získám Spotify for Artists?', a: 'Profil si nárokujete sami na artists.spotify.com. Stačí, aby na Spotify bylo alespoň jedno vaše vydání.' },
   { q: 'Můžu přejít od jiného distributora?', a: 'Ano. Při přechodu zachováme původní kódy ISRC, takže vaše přehrání a statistiky na platformách zůstanou.', link: { href: '/cs/blog/jak-prejit-k-jinemu-distributorovi', label: 'Jak přechod probíhá krok za krokem →' } },
-  { q: 'Distribuujete i videoklipy?', a: 'Ano. Oficiální videoklipy doručujeme na Spotify, Apple Music, VEVO a TIDAL. Na Spotify klip napojíme přímo ke skladbě, kterou u nás máte.', link: { href: '/cs/blog/videoklip-na-spotify-a-apple-music', label: 'Jak distribuce videoklipu probíhá →' } },
+  { q: 'Distribuujete i videoklipy?', a: 'Ano. Oficiální videoklipy doručujeme na Spotify, Apple Music a TIDAL, na VEVO do jeho ukončení 30. března 2027. Na Spotify klip napojíme přímo ke skladbě, kterou u nás máte.', link: { href: '/cs/blog/videoklip-na-spotify-a-apple-music', label: 'Jak distribuce videoklipu probíhá →' } },
 ];
 
 const PRICES = {
