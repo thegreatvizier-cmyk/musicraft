@@ -95,6 +95,7 @@ const TESTIMONIALS = [
 const FAQ_ITEMS = [
   { q: 'Jaký je rozdíl mezi Lite a Pro?', a: 'Lite je pro občasná vydání a menší katalogy. Pro je pro umělce a labely, kteří vydávají pravidelně. Nabízí přednostní vyřízení a rychlejší kontrolu.' },
   { q: 'Na kolik interpretů se tarif vztahuje?', a: 'Tarif Lite pokrývá jednoho interpreta. Pokud vydáváte pod více jmény nebo zastupujete label, domluvíme individuální podmínky.' },
+  { q: 'Vyplácíte umělcům 100 % příjmů?', a: 'Dřív jsme fungovali na modelu se 100% výplatou, jak zaznělo i v některých rozhovorech. Dnes máme tarify s nižším měsíčním poplatkem a podílem z příjmů: Lite 490 Kč měsíčně a 10 % z příjmů, Pro 890 Kč měsíčně a 5 % z příjmů (ceny bez DPH). Za jednotlivá vydání nic neplatíte.' },
   { q: 'Platí se za jednotlivá vydání?', a: 'Ne. Platíte měsíční nebo roční tarif a podíl z výnosů z distribuovaných vydání. Za jednotlivá vydání nic neplatíte.' },
   { q: 'Vystavujete faktury?', a: 'Ano, tarif fakturujeme v korunách. K cenám připočítáváme DPH.' },
   { q: 'Jak dlouho distribuce trvá?', a: 'Kontrolu vydání zvládneme do 5 pracovních dnů v Lite a do 2 pracovních dnů v Pro. Vydání proto zadávejte alespoň 14 dní před datem vydání. Za zpracování na straně platforem odpovídají jednotlivé platformy.' },
