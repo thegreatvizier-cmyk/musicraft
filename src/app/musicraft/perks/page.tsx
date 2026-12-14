@@ -3,21 +3,20 @@
 import MusicraftNav from '../components/MusicraftNav';
 
 // ─── Fat Berry DSP — negotiated offer details ──────────────────────────────
-// Both values are still pending from the partner. Filling either in later is a
-// one-line edit here — no markup changes needed. While the code is empty the
-// offer renders without the code line; while the URL is empty no visit button
-// is shown. The page looks finished in every combination.
+// The partner URL is live; the discount code is still pending. Filling the code
+// in later is a one-line edit here — no markup changes needed. While the code
+// is empty the offer renders without the code line. When the partner URL is
+// set, the logo and the partner name link to the partner's site.
 const FATBERRY_OFFER_CODE = '';
-const FATBERRY_URL = '';
+const FATBERRY_URL = 'https://fatberrydsp.com';
 
 type PartnerOffer = {
   // Shown as the offer heading, e.g. "For Musicraft artists".
   label: string;
   // The negotiated terms, rendered exactly as supplied by the partner.
   text: string;
-  // Fills in later — see the constants above.
+  // Discount code — see FATBERRY_OFFER_CODE above; the code line is hidden while empty.
   code: string;
-  url: string;
 };
 
 type Partner = {
@@ -29,6 +28,9 @@ type Partner = {
   // logoLight is kept here for a future light surface.
   logoDark: string;
   logoLight: string;
+  // Partner's site. When set, the logo and the partner name link here; empty
+  // leaves both as plain, unlinked brand elements.
+  url: string;
   description: string;
   offer: PartnerOffer;
 };
@@ -38,6 +40,7 @@ const PARTNERS: Partner[] = [
     name: 'Fat Berry DSP',
     logoDark: '/partners/fatberry-dark.svg',
     logoLight: '/partners/fatberry-light.svg',
+    url: FATBERRY_URL,
     description:
       'Fat Berry DSP makes audio plugins in Birmingham. Fourteen come at no cost, and every paid one has a 30-day trial.',
     offer: {
@@ -45,31 +48,53 @@ const PARTNERS: Partner[] = [
       text:
         'Voice Print — the Shusssh de-esser and the Berry Console channel strip — for $22.99 instead of $75.99. No expiry. Prices are in US dollars.',
       code: FATBERRY_OFFER_CODE,
-      url: FATBERRY_URL,
     },
   },
 ];
 
 function PartnerEntry({ partner }: { partner: Partner }) {
-  const { name, logoDark, offer } = partner;
+  const { name, logoDark, url, offer } = partner;
+
+  // Logo slot — partner-supplied light/dark SVG pair, dark variant on this dark
+  // background. Referenced as an image file, never inlined. The name lives in
+  // alt so the entry stays labelled even before the asset lands.
+  const logo = (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src={logoDark}
+      alt={name}
+      width={244}
+      height={58}
+      style={{ width: '100%', maxWidth: '220px', height: 'auto' }}
+    />
+  );
 
   return (
     <article
       className="p-8 md:p-10 rounded-2xl flex flex-col gap-7"
       style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.07)' }}
     >
-      {/* Logo slot — partner-supplied light/dark SVG pair, dark variant on this
-          dark background. Referenced as an image file, never inlined. The name
-          lives in alt so the entry stays labelled even before the asset lands. */}
-      <div className="flex items-center" style={{ minHeight: '58px' }}>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={logoDark}
-          alt={name}
-          width={244}
-          height={58}
-          style={{ width: '100%', maxWidth: '220px', height: 'auto' }}
-        />
+      {/* Brand: logo + name. When the partner URL is set, both link to the
+          partner's site in a new tab. */}
+      <div className="flex flex-col gap-3">
+        <div className="flex items-center" style={{ minHeight: '58px' }}>
+          {url ? (
+            <a href={url} target="_blank" rel="noopener" aria-label={name} className="inline-flex">
+              {logo}
+            </a>
+          ) : (
+            logo
+          )}
+        </div>
+        <h2 className="text-xl font-bold" style={{ color: '#E8E8F0', letterSpacing: '-0.01em' }}>
+          {url ? (
+            <a href={url} target="_blank" rel="noopener" className="transition-opacity hover:opacity-80" style={{ color: 'inherit' }}>
+              {name}
+            </a>
+          ) : (
+            name
+          )}
+        </h2>
       </div>
 
       <p className="text-base" style={{ color: '#E8E8F0', lineHeight: 1.7 }}>
@@ -104,17 +129,6 @@ function PartnerEntry({ partner }: { partner: Partner }) {
               {offer.code}
             </span>
           </p>
-        )}
-        {offer.url && (
-          <a
-            href={offer.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 mt-1 px-6 py-3 rounded-xl font-semibold text-white self-start"
-            style={{ background: 'linear-gradient(135deg, #7C3AED, #06B6D4)', boxShadow: '0 0 30px rgba(124,58,237,0.3)' }}
-          >
-            Visit {name}
-          </a>
         )}
       </div>
     </article>
