@@ -16,7 +16,7 @@ const nextConfig = {
   async redirects() {
     // Short public URLs (used e.g. by partner referral links) -> actual routes under /musicraft.
     // Query strings (e.g. ?ref=CODE) are preserved automatically.
-    const pages = ['pricing', 'how-it-works', 'artists', 'addons', 'apply', 'contact', 'support', 'terms', 'privacy'];
+    const pages = ['pricing', 'how-it-works', 'artists', 'addons', 'apply', 'contact', 'support', 'terms', 'privacy', 'perks'];
     return [
       // Czech domain -> Czech version on the main domain (keeps one canonical site for search engines).
       {
